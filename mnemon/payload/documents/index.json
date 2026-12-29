@@ -16,10 +16,31 @@
       ],
       "createdAt": "2026-12-29T15:59:34.742Z",
       "updatedAt": "2026-12-29T15:59:34.742Z",
-      "lastAccessedAt": "2026-12-29T16:19:43.887Z",
+      "lastAccessedAt": "2026-12-29T21:43:32.403Z",
       "revision": 1,
       "contentHash": "737214892cf5539bc7b6cbee5b2f338ec9215a3b5983e2c9df6dae857bb0d641",
       "sizeBytes": 2141,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "cf08af9c-2c76-4bc5-a4af-c0d30d9d899d",
+      "title": "DP Review: Unattended Login Solution for Google Chrome in Headless Container",
+      "description": "Summary of the Google login automation task and its resolution",
+      "status": "active",
+      "filename": "dp-review-unattended-login-solution-for-google-c-cf08af9c.md",
+      "relativePath": "documents/active/dp-review-unattended-login-solution-for-google-c-cf08af9c.md",
+      "sourcePaths": [
+        "dsh-chrome-agent-usage.md"
+      ],
+      "sessionIds": [
+        "mnemon-review-v1-32c88255-d0ff-4a1d-bbe3-34325d1c2351"
+      ],
+      "createdAt": "2026-12-29T21:43:43.073Z",
+      "updatedAt": "2026-12-29T21:43:43.073Z",
+      "lastAccessedAt": "2026-12-29T21:43:43.073Z",
+      "revision": 1,
+      "contentHash": "751b5e3fa829f5bad9ebcb243e024860cc0e756efff06503362bf4c461b6b53a",
+      "sizeBytes": 2569,
       "memoryBodyIds": []
     }
   ]
