@@ -1,4 +1,26 @@
 {
   "version": 1,
-  "documents": []
+  "documents": [
+    {
+      "id": "ff2a1d6d-767d-4a27-9bcc-56502ec1b044",
+      "title": "Distrobox headed Chrome agent setup (dsh-chrome-agent)",
+      "description": "Operating procedure: headed Chrome inside distrobox container with Xvfb virtual display and GPU passthrough on a headless Arch Linux host.",
+      "status": "active",
+      "filename": "distrobox-headed-chrome-agent-setup-dsh-chrome-a-ff2a1d6d.md",
+      "relativePath": "documents/active/distrobox-headed-chrome-agent-setup-dsh-chrome-a-ff2a1d6d.md",
+      "sourcePaths": [
+        "dsh-chrome-agent-usage.md"
+      ],
+      "sessionIds": [
+        "mnemon-review-v1-dcdb0421-c58c-48e8-8e5a-8987572776cb"
+      ],
+      "createdAt": "2026-12-29T15:59:34.742Z",
+      "updatedAt": "2026-12-29T15:59:34.742Z",
+      "lastAccessedAt": "2026-12-29T16:19:43.887Z",
+      "revision": 1,
+      "contentHash": "737214892cf5539bc7b6cbee5b2f338ec9215a3b5983e2c9df6dae857bb0d641",
+      "sizeBytes": 2141,
+      "memoryBodyIds": []
+    }
+  ]
 }
