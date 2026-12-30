@@ -16,7 +16,7 @@
       ],
       "createdAt": "2026-12-29T15:59:34.742Z",
       "updatedAt": "2026-12-29T15:59:34.742Z",
-      "lastAccessedAt": "2026-12-29T21:43:32.403Z",
+      "lastAccessedAt": "2026-12-29T22:29:43.762Z",
       "revision": 1,
       "contentHash": "737214892cf5539bc7b6cbee5b2f338ec9215a3b5983e2c9df6dae857bb0d641",
       "sizeBytes": 2141,
@@ -37,10 +37,29 @@
       ],
       "createdAt": "2026-12-29T21:43:43.073Z",
       "updatedAt": "2026-12-29T21:43:43.073Z",
-      "lastAccessedAt": "2026-12-29T21:43:43.073Z",
+      "lastAccessedAt": "2026-12-29T22:29:43.762Z",
       "revision": 1,
       "contentHash": "751b5e3fa829f5bad9ebcb243e024860cc0e756efff06503362bf4c461b6b53a",
       "sizeBytes": 2569,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "8da22ecc-7bc0-4232-bd97-a9fb4788c80b",
+      "title": "AnyDesk Unattended Access Setup - Review Summary",
+      "description": "Investigation handoff: AnyDesk unattended access configured in distrobox container, end-to-end verification inconclusive.",
+      "status": "active",
+      "filename": "anydesk-unattended-access-setup-review-summary-8da22ecc.md",
+      "relativePath": "documents/active/anydesk-unattended-access-setup-review-summary-8da22ecc.md",
+      "sourcePaths": [],
+      "sessionIds": [
+        "mnemon-review-v1-cddcfe71-808a-4530-a65e-c4f4d04714ed"
+      ],
+      "createdAt": "2026-12-29T22:30:14.790Z",
+      "updatedAt": "2026-12-29T22:30:14.790Z",
+      "lastAccessedAt": "2026-12-29T22:30:14.790Z",
+      "revision": 1,
+      "contentHash": "7aa2337b1c97e4fd02e85f473c6222e4700ecf2f0d063249107ea10f20bfc201",
+      "sizeBytes": 2553,
       "memoryBodyIds": []
     }
   ]
