@@ -4,12 +4,13 @@
     "payload/runtime/memories.json": "dc5c3e3ede8f8f5e7365bafcc7e6783c622b48157b52497ff81e11bbbb92cb4c",
     "payload/runtime/USER.md": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
     "payload/runtime/MEMORY.md": "cfed240f6b97d63c0775f7b2f10190b5873147af19cd02578461d74a5ccfe9a7",
-    "payload/documents/index.json": "ec6ef4b0a3f1be85b836ba414ebf6547058e0747b59e8a6a47afd7cb90fcf1bf",
+    "payload/documents/index.json": "025e720ab755d2f22a1e3452368467dd5fd5516196de43c67adfd63a7003d335",
     "payload/documents/active/distrobox-headed-chrome-agent-setup-dsh-chrome-a-ff2a1d6d.md": "9b9af048f427fb7a2f8819d8b3a35cf26518e93bc3c7a757acf1e123b9ba952e",
     "payload/documents/active/dp-review-unattended-login-solution-for-google-c-cf08af9c.md": "3205f7ba683706ddd7be97aaa6b42277b0d1eb5140396f4a215b7c84152e057f",
     "payload/documents/active/anydesk-unattended-access-setup-review-summary-8da22ecc.md": "3ab3f2d01bb6bec1c15d2d49eb0e322844e100d9c051c8819fe65d78b67a3bdf",
     "payload/documents/active/google-login-2fa-flow-with-signal-file-sync-in-d-030da9cd.md": "fb7bf16e2241dd9451462aa7e6de60dfd59a7656b6fe0cf4110842241939f96c",
     "payload/documents/active/vnc-remote-access-for-distrobox-chrome-agent-x11-ccf65663.md": "33928ddd38520e4080456828949a9105e8141e531118e333c754a7e37625b6aa",
+    "payload/documents/active/tiktok-studio-private-upload-flow-kiosk-chrome-799c14d9.md": "01793ffdecfd709887d8fd4c72499c6d46407c54cdfa5d2b97a8fe31472ee46f",
     "payload/data/.dsh-memory-bodies.json": "dc6020b75bab2ed6109193aea9c3427c22d9d2b6edd223c4c8c6cd87ad0c67dd"
   }
 }
