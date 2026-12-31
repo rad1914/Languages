@@ -2,7 +2,7 @@
   "format": "mnemonpack",
   "version": 1,
   "scope": "full",
-  "exportedAt": "2026-12-31T06:21:07.749Z",
+  "exportedAt": "2026-12-31T16:08:59.255Z",
   "source": {
     "plugin": "dsh-mnemon",
     "pluginVersion": "1.0.12"
@@ -16,8 +16,8 @@
     {
       "component": "runtime",
       "files": 3,
-      "bytes": 8418,
-      "items": 5
+      "bytes": 1350,
+      "items": 1
     },
     {
       "component": "documents",
@@ -36,12 +36,43 @@
     "channel": "git",
     "branch": "mnemon-sync",
     "subdir": "mnemon/",
-    "pushedAt": "2026-12-31T06:21:07.749Z",
+    "pushedAt": "2026-12-31T16:08:59.255Z",
     "machine": {
       "id": "5674f3d5-4ec1-458f-9ba0-c5a4eef4ef27",
       "label": "arch",
       "createdAt": "2026-12-29T15:45:43.738Z"
     },
-    "tombstones": []
+    "tombstones": [
+      {
+        "target": "memory",
+        "contentHash": "6e4411a4a2b1eaa2011c89e7f897d495de2b04c707cdb118664e21c610151b4f",
+        "deletedAt": "2026-12-31T16:08:59.093Z",
+        "machine": "5674f3d5-4ec1-458f-9ba0-c5a4eef4ef27"
+      },
+      {
+        "target": "memory",
+        "contentHash": "63039b7e6fd99974ca79c5422b9486af1f900cd1c198659fbfe766a02c508077",
+        "deletedAt": "2026-12-31T16:08:59.093Z",
+        "machine": "5674f3d5-4ec1-458f-9ba0-c5a4eef4ef27"
+      },
+      {
+        "target": "memory",
+        "contentHash": "b5d9835b9e0852bac3b60806b00d91d60430e20424b357a57d8f35e7f5d800a4",
+        "deletedAt": "2026-12-31T16:08:59.093Z",
+        "machine": "5674f3d5-4ec1-458f-9ba0-c5a4eef4ef27"
+      },
+      {
+        "target": "memory",
+        "contentHash": "8280c382b83f496db5eac36ba1279916d9ffa3cdc02d21252a4f328710877a6a",
+        "deletedAt": "2026-12-31T16:08:59.093Z",
+        "machine": "5674f3d5-4ec1-458f-9ba0-c5a4eef4ef27"
+      },
+      {
+        "target": "memory",
+        "contentHash": "d9c61234f58df1346f12749433afb67a48606741e96dfc264f26c99e3d33b433",
+        "deletedAt": "2026-12-31T16:08:59.093Z",
+        "machine": "5674f3d5-4ec1-458f-9ba0-c5a4eef4ef27"
+      }
+    ]
   }
 }
