@@ -24,6 +24,42 @@
         "label": "arch",
         "at": "2026-12-29T20:54:05.599Z"
       }
+    },
+    {
+      "content": "El upload funcionó y el enlace está listo ✅ **🔗 Enlace de descarga en gofile:** https://gofile.io/d/Kyc9dToA Detalles del archivo subido: | Campo | Valor | |-------|-------| | Nombre | `sonoluminiscencia_60fps.mp4` | | Tamaño | 61 MB | | MIME | video/mp4 | | MD5 | `8f4f43b4b029abb0a2fe37556c97c109` | | Código (code) | `pyCWWbxV` | | ID | `bbe5e93c-2412-42d2-87cc-0d0307e69287` | | Servidor | store-eu-par-5 | **Notas:** - El enlace abre la página de descarga de gofile (HTML 200 OK). La descarga real del archivo la genera la propia página (JS + verificación anti-bot de gofile); no hay una URL de descarga directa simple por este mecanismo. Si el enlace te muestra una pantalla con un botón de descarga, presionar \"Descargar\" funciona normal. - El archivo también sigue disponible localmente en `/root/Documents/gemini-video/sonoluminiscencia_60fps.mp4` (verificado: MP4 ISO Media, 1080×1920, 60fps). - El enlace de gofile es público — cualquiera con la URL puede abrir la página de descarga. Si no quieres que quede público, avísame y lo elimino.",
+      "target": "memory",
+      "importance": "normal",
+      "created_at": "2026-12-30T23:40:36.772Z",
+      "updated_at": "2026-12-30T23:40:36.772Z",
+      "origin": {
+        "machine": "5674f3d5-4ec1-458f-9ba0-c5a4eef4ef27",
+        "label": "arch",
+        "at": "2026-12-30T23:40:36.772Z"
+      }
+    },
+    {
+      "content": "Listo ✅ — el video se generó, se descargó y está aquí: **📱 [sonoluminiscencia_60fps.mp4](/root/Documents/gemini-video/sonoluminiscencia_60fps.mp4)** — 61 MB · MP4 (ISO Media) · 1080×1920 · 60 fps ### Qué hice 1. **Reinicié el kiosk Chrome** en `:0` con `--remote-debugging-port=9222` sobre `/tmp/chrome-profile-persistent/` (mantiene tu sesión logueada). 2. **Abrí la app de Gemini** en `https://gemini.google.com/u/4/app/a60f766a15d05b88` y envié tu mensaje: *\"let new top catchy uncommon niche hook capsule easy simple explained from scratch vibrant energetic high dopamine ultra premium colorful fluid-scenes glowing with transitions and effects using detailed rich info and actual synchronized lyrics\"*. 3. **Esperé la generación**: Gemini escribió el guión (sonoluminescence), sintetizó el audio 48kHz con voces RMS-alineadas, renderizó el MP4 60fps en dos workers y lo verificó con ffprobe/ebur128. 4. **Descargué el video** a través del navegador autenticado (el enlace directo bloquea descargas sin sesión). ### Notas - El archivo es el real (verificado: `ISO Media, MP4 Base Media v1`, magic `ftypisom`), no el HTML de login que devuelve el enlace sin cookies. - El Chrome kiosk sigue corriendo sobre `:0` con la conversación completada — puedes verlo por VNC (`192.168.100.77:5900`) o en el monitor físico. - Si quieres, puedo cerrar/reiniciar el kiosk para dejarlo tal cual estaba antes.",
+      "target": "memory",
+      "importance": "normal",
+      "created_at": "2026-12-30T23:40:42.404Z",
+      "updated_at": "2026-12-30T23:40:42.404Z",
+      "origin": {
+        "machine": "5674f3d5-4ec1-458f-9ba0-c5a4eef4ef27",
+        "label": "arch",
+        "at": "2026-12-30T23:40:42.404Z"
+      }
+    },
+    {
+      "content": "Flujo capsules-hook IA: kiosk Chrome :0 con --remote-debugging-port=9222 (perfil /tmp/chrome-profile-persistent, no abrir 2da instancia) → puppeteer connect (NODE_PATH=/usr/lib/node_modules) → tipo prompt en div[role=textbox] y Enter → esperar <video> nuevo (borrar before[] srcs) → clic botón \"Descargar video\" (Chrome guarda a /root/Downloads) → copiar a /root/Documents/gemini-video. gofile upload: curl -F \"file=@<path>\" https://upload.gofile.io/uploadFile → enlace https://gofile.io/d/<code>",
+      "target": "memory",
+      "importance": "normal",
+      "created_at": "2026-12-30T23:47:40.326Z",
+      "updated_at": "2026-12-30T23:47:40.326Z",
+      "origin": {
+        "machine": "5674f3d5-4ec1-458f-9ba0-c5a4eef4ef27",
+        "label": "arch",
+        "at": "2026-12-30T23:47:40.326Z"
+      }
     }
   ]
 }

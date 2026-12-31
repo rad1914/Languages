@@ -16,7 +16,7 @@
       ],
       "createdAt": "2026-12-29T15:59:34.742Z",
       "updatedAt": "2026-12-29T15:59:34.742Z",
-      "lastAccessedAt": "2026-12-30T21:17:44.447Z",
+      "lastAccessedAt": "2026-12-31T00:00:01.633Z",
       "revision": 1,
       "contentHash": "737214892cf5539bc7b6cbee5b2f338ec9215a3b5983e2c9df6dae857bb0d641",
       "sizeBytes": 2141,
@@ -37,7 +37,7 @@
       ],
       "createdAt": "2026-12-29T21:43:43.073Z",
       "updatedAt": "2026-12-29T21:43:43.073Z",
-      "lastAccessedAt": "2026-12-30T21:17:44.447Z",
+      "lastAccessedAt": "2026-12-30T22:42:49.904Z",
       "revision": 1,
       "contentHash": "751b5e3fa829f5bad9ebcb243e024860cc0e756efff06503362bf4c461b6b53a",
       "sizeBytes": 2569,
@@ -56,10 +56,52 @@
       ],
       "createdAt": "2026-12-29T22:30:14.790Z",
       "updatedAt": "2026-12-29T22:30:14.790Z",
-      "lastAccessedAt": "2026-12-30T21:17:44.447Z",
+      "lastAccessedAt": "2026-12-30T22:16:45.488Z",
       "revision": 1,
       "contentHash": "7aa2337b1c97e4fd02e85f473c6222e4700ecf2f0d063249107ea10f20bfc201",
       "sizeBytes": 2553,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "030da9cd-f4f0-4ca2-8b2e-745903bda367",
+      "title": "Google Login 2FA Flow with Signal-File Sync in Distrobox Chrome Agent",
+      "description": "Documents the 2FA/device verification flow, signal-file approach for user interaction in headless distrobox, and persistent profile management for Google login automation.",
+      "status": "active",
+      "filename": "google-login-2fa-flow-with-signal-file-sync-in-d-030da9cd.md",
+      "relativePath": "documents/active/google-login-2fa-flow-with-signal-file-sync-in-d-030da9cd.md",
+      "sourcePaths": [
+        "dsh-chrome-agent-usage.md"
+      ],
+      "sessionIds": [
+        "mnemon-review-v1-9b787df6-b3d6-4f94-90d5-4e231955982f"
+      ],
+      "createdAt": "2026-12-30T22:01:46.818Z",
+      "updatedAt": "2026-12-30T22:01:46.818Z",
+      "lastAccessedAt": "2026-12-31T00:00:01.633Z",
+      "revision": 1,
+      "contentHash": "b056be56e4cf56f4e2cdb9911aea6bccdcb0eb708c1530e829f7a6ad5b89f94a",
+      "sizeBytes": 4583,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "ccf65663-a445-4a3c-b3d1-dc0b9c2aaa40",
+      "title": "VNC Remote Access for Distrobox Chrome Agent (x11vnc on Xvfb :1)",
+      "description": "Operating procedure: x11vnc on virtual display :1 for remote viewing of headed Chrome in distrobox container on headless Arch host.",
+      "status": "active",
+      "filename": "vnc-remote-access-for-distrobox-chrome-agent-x11-ccf65663.md",
+      "relativePath": "documents/active/vnc-remote-access-for-distrobox-chrome-agent-x11-ccf65663.md",
+      "sourcePaths": [
+        "dsh-chrome-agent-usage.md"
+      ],
+      "sessionIds": [
+        "mnemon-review-v1-901312c0-f894-4f3e-9627-af16cd8b154d"
+      ],
+      "createdAt": "2026-12-30T22:07:09.746Z",
+      "updatedAt": "2026-12-30T22:07:09.746Z",
+      "lastAccessedAt": "2026-12-31T00:00:01.633Z",
+      "revision": 1,
+      "contentHash": "a164231621c4c59feb40a99ceef5b3751141f982d959d5948745236f1ffb9359",
+      "sizeBytes": 3210,
       "memoryBodyIds": []
     }
   ]
