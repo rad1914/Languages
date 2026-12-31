@@ -117,7 +117,7 @@
       ],
       "createdAt": "2026-12-31T03:08:05.123Z",
       "updatedAt": "2026-12-31T03:08:05.123Z",
-      "lastAccessedAt": "2026-12-31T13:54:19.966Z",
+      "lastAccessedAt": "2026-12-31T21:32:32.787Z",
       "revision": 1,
       "contentHash": "0daecd52283044c7cf952b854df404c2737002044563db8094ceb2bc06ae3807",
       "sizeBytes": 2894,
@@ -138,10 +138,52 @@
       ],
       "createdAt": "2026-12-31T04:05:49.262Z",
       "updatedAt": "2026-12-31T04:05:49.262Z",
-      "lastAccessedAt": "2026-12-31T13:54:19.966Z",
+      "lastAccessedAt": "2026-12-31T21:32:32.787Z",
       "revision": 1,
       "contentHash": "42a43d1a31e60ba530b4fbba0657f042f3bcae735da333d9b1970b4ae955f7c1",
       "sizeBytes": 4681,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "13ae14ed-3732-4930-9f4e-b42b0e2149d9",
+      "title": "Kiosk Chrome/Xorg Reboot Recovery & Toolkit Consolidation",
+      "description": "Reboot recovery for the kiosk Xorg/Chrome + CDP stack, why /tmp persistence fails (profile + scripts wiped, Google session lost), and the persistent toolkit location consolidating the Gemini/TikTok flow scripts.",
+      "status": "active",
+      "filename": "kiosk-chrome-xorg-reboot-recovery-toolkit-consol-13ae14ed.md",
+      "relativePath": "documents/active/kiosk-chrome-xorg-reboot-recovery-toolkit-consol-13ae14ed.md",
+      "sourcePaths": [
+        "scripts/tiktok-flow/README.md"
+      ],
+      "sessionIds": [
+        "mnemon-review-v1-0c605815-06dc-4560-986f-c81c3cb34522"
+      ],
+      "createdAt": "2026-12-31T21:12:54.605Z",
+      "updatedAt": "2026-12-31T21:12:54.605Z",
+      "lastAccessedAt": "2026-12-31T21:32:32.787Z",
+      "revision": 1,
+      "contentHash": "677e34e52ae4cdb15e79ee44c2cde80372a6296cfc87d3f33dd2eef7e05901ac",
+      "sizeBytes": 4710,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "87c69169-ac8e-47d2-a7f6-7623717dc37f",
+      "title": "YouTube cápsulas: decisión de programación DSH y estado post-reinicio",
+      "description": "YouTube cápsulas: decisión de programación DSH (schedule_create 9:00/13:00/20:00, visibilidad Público programado) y estado de sesión post-reinicio del kiosk (YouTube→signin, Gemini deslogueado). Complementa el documento de recuperación de reinicio.",
+      "status": "active",
+      "filename": "youtube-ca-psulas-decisio-n-de-programacio-n-dsh-87c69169.md",
+      "relativePath": "documents/active/youtube-ca-psulas-decisio-n-de-programacio-n-dsh-87c69169.md",
+      "sourcePaths": [
+        "scripts/tiktok-flow/README.md"
+      ],
+      "sessionIds": [
+        "mnemon-review-v1-5a7673c8-2d92-4855-9591-8802776de46d"
+      ],
+      "createdAt": "2026-12-31T21:25:44.918Z",
+      "updatedAt": "2026-12-31T21:25:44.918Z",
+      "lastAccessedAt": "2026-12-31T21:32:32.787Z",
+      "revision": 1,
+      "contentHash": "3040597c6e535184c90e0c3f74ce5a0e7e5fe1da5a6a04c3e2a1c8ee7d0e2e88",
+      "sizeBytes": 3852,
       "memoryBodyIds": []
     }
   ]
