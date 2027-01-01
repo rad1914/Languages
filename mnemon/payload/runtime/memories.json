@@ -12,6 +12,18 @@
         "label": "arch",
         "at": "2026-12-31T21:37:53.248Z"
       }
+    },
+    {
+      "content": "User wants new video generation with schedules at 9:00, 15:30, 19:30, no repeated ideas, fill gaps with new generation",
+      "target": "memory",
+      "importance": "normal",
+      "created_at": "2027-01-01T17:08:46.534Z",
+      "updated_at": "2027-01-01T17:08:46.534Z",
+      "origin": {
+        "machine": "5674f3d5-4ec1-458f-9ba0-c5a4eef4ef27",
+        "label": "arch",
+        "at": "2027-01-01T17:08:46.534Z"
+      }
     }
   ]
 }

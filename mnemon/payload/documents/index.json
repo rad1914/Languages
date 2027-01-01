@@ -117,7 +117,7 @@
       ],
       "createdAt": "2026-12-31T03:08:05.123Z",
       "updatedAt": "2026-12-31T03:08:05.123Z",
-      "lastAccessedAt": "2027-01-01T07:15:47.705Z",
+      "lastAccessedAt": "2027-01-01T18:14:04.128Z",
       "revision": 1,
       "contentHash": "0daecd52283044c7cf952b854df404c2737002044563db8094ceb2bc06ae3807",
       "sizeBytes": 2894,
@@ -138,7 +138,7 @@
       ],
       "createdAt": "2026-12-31T04:05:49.262Z",
       "updatedAt": "2026-12-31T04:05:49.262Z",
-      "lastAccessedAt": "2027-01-01T07:15:47.705Z",
+      "lastAccessedAt": "2027-01-01T18:14:04.128Z",
       "revision": 1,
       "contentHash": "42a43d1a31e60ba530b4fbba0657f042f3bcae735da333d9b1970b4ae955f7c1",
       "sizeBytes": 4681,
@@ -159,7 +159,7 @@
       ],
       "createdAt": "2026-12-31T21:12:54.605Z",
       "updatedAt": "2026-12-31T21:12:54.605Z",
-      "lastAccessedAt": "2027-01-01T06:27:49.537Z",
+      "lastAccessedAt": "2027-01-01T17:13:50.711Z",
       "revision": 1,
       "contentHash": "677e34e52ae4cdb15e79ee44c2cde80372a6296cfc87d3f33dd2eef7e05901ac",
       "sizeBytes": 4710,
@@ -180,7 +180,7 @@
       ],
       "createdAt": "2026-12-31T21:25:44.918Z",
       "updatedAt": "2026-12-31T21:25:44.918Z",
-      "lastAccessedAt": "2026-12-31T21:32:32.787Z",
+      "lastAccessedAt": "2027-01-01T17:13:50.711Z",
       "revision": 1,
       "contentHash": "3040597c6e535184c90e0c3f74ce5a0e7e5fe1da5a6a04c3e2a1c8ee7d0e2e88",
       "sizeBytes": 3852,
@@ -199,7 +199,7 @@
       ],
       "createdAt": "2026-12-31T23:14:12.500Z",
       "updatedAt": "2026-12-31T23:14:12.500Z",
-      "lastAccessedAt": "2027-01-01T07:15:47.705Z",
+      "lastAccessedAt": "2027-01-01T17:08:41.251Z",
       "revision": 1,
       "contentHash": "805c355f3d4d771b689d15ae77f2f6e0930ceaef7cd355411863ccbe2c568fc7",
       "sizeBytes": 3473,
@@ -239,10 +239,31 @@
       ],
       "createdAt": "2027-01-01T07:09:54.674Z",
       "updatedAt": "2027-01-01T07:09:54.674Z",
-      "lastAccessedAt": "2027-01-01T07:15:47.705Z",
+      "lastAccessedAt": "2027-01-01T18:14:04.128Z",
       "revision": 1,
       "contentHash": "2afa65aef0e321455ee98677e754c2735ede82b6f2fa4c23134f9f35507268cb",
       "sizeBytes": 1103,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "9f66d9e2-8f2c-4345-9f30-10b96340db64",
+      "title": "Schedule Gap Analysis - TikTok/YouTube",
+      "description": "Analysis of current video scheduling gaps for 9:00, 15:30, 19:30 slots",
+      "status": "active",
+      "filename": "schedule-gap-analysis-tiktok-youtube-9f66d9e2.md",
+      "relativePath": "documents/active/schedule-gap-analysis-tiktok-youtube-9f66d9e2.md",
+      "sourcePaths": [
+        "gemini-video"
+      ],
+      "sessionIds": [
+        "mnemon-review-v1-05ca39b5-6045-4e40-becd-6ee644d48fe8"
+      ],
+      "createdAt": "2027-01-01T17:14:46.225Z",
+      "updatedAt": "2027-01-01T17:14:46.225Z",
+      "lastAccessedAt": "2027-01-01T18:14:04.128Z",
+      "revision": 1,
+      "contentHash": "25e90fddeb64a1b1fd38132d71ff81b9f4efe518ded49d81102b359428d07d04",
+      "sizeBytes": 1962,
       "memoryBodyIds": []
     }
   ]

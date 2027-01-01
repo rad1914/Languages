@@ -1,1 +1,3 @@
 Flujo capsulas IA/TikTok (kiosk Chrome :0 logged-in, perfil /tmp/chrome-profile-persistent, CDP 9222): toolkit en /root/Documents/scripts/tiktok-flow/ (gemini-capsule.js para generar+descargar cápsula, tiktok-upload-schedule.js para subir y agendar con visibilidad Friends —privadas no se pueden agendar—, tiktok-verify.js para revisar Posts; README.md con detalles). Copiar videos a /root/Documents/gemini-video/. gofile: curl -F "file=@<path>" https://upload.gofile.io/uploadFile
+§
+User wants new video generation with schedules at 9:00, 15:30, 19:30, no repeated ideas, fill gaps with new generation
