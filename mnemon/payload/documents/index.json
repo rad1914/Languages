@@ -16,7 +16,7 @@
       ],
       "createdAt": "2026-12-29T15:59:34.742Z",
       "updatedAt": "2026-12-29T15:59:34.742Z",
-      "lastAccessedAt": "2027-01-01T07:08:48.411Z",
+      "lastAccessedAt": "2027-01-01T19:31:37.705Z",
       "revision": 1,
       "contentHash": "737214892cf5539bc7b6cbee5b2f338ec9215a3b5983e2c9df6dae857bb0d641",
       "sizeBytes": 2141,
@@ -56,7 +56,7 @@
       ],
       "createdAt": "2026-12-29T22:30:14.790Z",
       "updatedAt": "2026-12-29T22:30:14.790Z",
-      "lastAccessedAt": "2027-01-01T07:08:48.411Z",
+      "lastAccessedAt": "2027-01-01T19:31:37.705Z",
       "revision": 1,
       "contentHash": "7aa2337b1c97e4fd02e85f473c6222e4700ecf2f0d063249107ea10f20bfc201",
       "sizeBytes": 2553,
@@ -98,7 +98,7 @@
       ],
       "createdAt": "2026-12-30T22:07:09.746Z",
       "updatedAt": "2026-12-30T22:07:09.746Z",
-      "lastAccessedAt": "2027-01-01T07:08:48.411Z",
+      "lastAccessedAt": "2027-01-01T19:31:37.705Z",
       "revision": 1,
       "contentHash": "a164231621c4c59feb40a99ceef5b3751141f982d959d5948745236f1ffb9359",
       "sizeBytes": 3210,
@@ -159,7 +159,7 @@
       ],
       "createdAt": "2026-12-31T21:12:54.605Z",
       "updatedAt": "2026-12-31T21:12:54.605Z",
-      "lastAccessedAt": "2027-01-01T17:13:50.711Z",
+      "lastAccessedAt": "2027-01-01T19:31:37.705Z",
       "revision": 1,
       "contentHash": "677e34e52ae4cdb15e79ee44c2cde80372a6296cfc87d3f33dd2eef7e05901ac",
       "sizeBytes": 4710,
@@ -264,6 +264,69 @@
       "revision": 1,
       "contentHash": "25e90fddeb64a1b1fd38132d71ff81b9f4efe518ded49d81102b359428d07d04",
       "sizeBytes": 1962,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "a6a6004b-3ae2-43ab-821f-37f7f55caa2b",
+      "title": "Investigación amdgpu error -2 discovery failed (GPU 0000:03:00.0)",
+      "description": "Hallazgos de la revisión de registros del sistema sobre el fallo recurrente del driver amdgpu (código -ENOENT) en el dispositivo PCI 0000:03:00.0, con posible relación al parámetro amdgpu.discovery=0 en la línea de arranque del kernel.",
+      "status": "active",
+      "filename": "investigacio-n-amdgpu-error-2-discovery-failed-g-a6a6004b.md",
+      "relativePath": "documents/active/investigacio-n-amdgpu-error-2-discovery-failed-g-a6a6004b.md",
+      "sourcePaths": [],
+      "sessionIds": [
+        "mnemon-review-v1-7b0d3ec8-1a3b-43ee-8c05-12cde073f88f"
+      ],
+      "createdAt": "2027-01-01T19:32:02.218Z",
+      "updatedAt": "2027-01-01T19:32:02.218Z",
+      "lastAccessedAt": "2027-01-01T20:58:06.285Z",
+      "revision": 1,
+      "contentHash": "787354a1ae5b05cd43f79fa71b838fc447dbfa9825e8e3475cf6ad7d242a58c8",
+      "sizeBytes": 3493,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "823986d2-3dd0-456b-a7f1-df0822e03f3f",
+      "title": "Entorno DynamiCrafter: diagnóstico de hardware y OpenVINO (solo CPU)",
+      "description": "Investigación de entorno para ejecutar DynamiCrafter 256 en i7-7700K + Intel HD 630 + AMD R5 340. Inferencia verificada solo en CPU vía OpenVINO; las dos GPU no tienen backend de IA confirmado. Decisión de descarga del checkpoint pendiente.",
+      "status": "active",
+      "filename": "entorno-dynamicrafter-diagno-stico-de-hardware-y-823986d2.md",
+      "relativePath": "documents/active/entorno-dynamicrafter-diagno-stico-de-hardware-y-823986d2.md",
+      "sourcePaths": [
+        "dynamicrafter-test/pyproject.toml",
+        "dynamicrafter-test/.python-version"
+      ],
+      "sessionIds": [
+        "mnemon-review-v1-41f61885-a6f8-4401-87c8-4b0bf968537e"
+      ],
+      "createdAt": "2027-01-01T20:21:55.314Z",
+      "updatedAt": "2027-01-01T20:21:55.314Z",
+      "lastAccessedAt": "2027-01-01T20:58:06.285Z",
+      "revision": 1,
+      "contentHash": "d07d4609df2e7806a7765db3dea4d7415876ce6405a31e0e969c8d7dec0b56b8",
+      "sizeBytes": 4479,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "317d502d-65b9-4a99-8def-a4428e6e3563",
+      "title": "DynamiCrafter 256: dependencias, verificación y plan de conversión OpenVINO (CPU)",
+      "description": "Entorno aislado Python 3.9.25 para DynamiCrafter 256: versiones de dependencias, correcciones aplicadas, verificación de imports, decisión del usuario (Opción A, sin descargar checkpoint aún) y próximo paso: clonar DynamiCrafter y seguir tutorial de Intel para convertir 5 componentes a OpenVINO IR. Vincula al diagnóstico de hardware existente.",
+      "status": "active",
+      "filename": "dynamicrafter-256-dependencias-verificacio-n-y-p-317d502d.md",
+      "relativePath": "documents/active/dynamicrafter-256-dependencias-verificacio-n-y-p-317d502d.md",
+      "sourcePaths": [
+        "dynamicrafter-test/pyproject.toml",
+        "dynamicrafter-test/.python-version"
+      ],
+      "sessionIds": [
+        "mnemon-review-v1-a5446c4a-8d1c-425c-9099-abc5fffe8b5c"
+      ],
+      "createdAt": "2027-01-01T20:58:47.237Z",
+      "updatedAt": "2027-01-01T20:58:47.237Z",
+      "lastAccessedAt": "2027-01-01T20:58:47.237Z",
+      "revision": 1,
+      "contentHash": "a5a5ddd6e8fb963dfaedcf46147d8812757777aef25564dec1c1c2bda5506c7f",
+      "sizeBytes": 4492,
       "memoryBodyIds": []
     }
   ]
