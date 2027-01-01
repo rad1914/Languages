@@ -4,7 +4,7 @@
     "payload/runtime/memories.json": "28989f46d158ef47524941450256348c24875f6054ec4d239c3d1de3e37a400e",
     "payload/runtime/USER.md": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
     "payload/runtime/MEMORY.md": "777a6f5179bfd7d627c8d1bbc37655cbf0f07d362ec3790bfee873144838a393",
-    "payload/documents/index.json": "7f62f8e68505e2aae96768c1a666d98182bcf883705c16a85a5158a59e5a0c4c",
+    "payload/documents/index.json": "34f1077f38b892e16b70892b72e9716575f806028b49e51e3d49c77995895f59",
     "payload/documents/active/distrobox-headed-chrome-agent-setup-dsh-chrome-a-ff2a1d6d.md": "9b9af048f427fb7a2f8819d8b3a35cf26518e93bc3c7a757acf1e123b9ba952e",
     "payload/documents/active/dp-review-unattended-login-solution-for-google-c-cf08af9c.md": "3205f7ba683706ddd7be97aaa6b42277b0d1eb5140396f4a215b7c84152e057f",
     "payload/documents/active/anydesk-unattended-access-setup-review-summary-8da22ecc.md": "3ab3f2d01bb6bec1c15d2d49eb0e322844e100d9c051c8819fe65d78b67a3bdf",
@@ -16,6 +16,7 @@
     "payload/documents/active/youtube-ca-psulas-decisio-n-de-programacio-n-dsh-87c69169.md": "234b0377731ef3cbcba3221c3690ac1df526261298103b512a594e841c030918",
     "payload/documents/active/gemini-session-expiry-bot-blocked-auto-re-login--cd1d027f.md": "001466e4ee8839cee72ba2e62fb42282270fbf00a99508cced8bfceda878163e",
     "payload/documents/active/fedora-device-on-tailscale-network-remote-access-59380282.md": "13bc21d2a477311a453f1d1f0496674735b37479b5818f2404fcf42b9edd8095",
+    "payload/documents/active/distrobox-pytorch-cpu-video-generation-on-precis-aa33069c.md": "96e3da47843f01feee51ce7a30d59d5f30803c7ec1ed88c629f16d7a0b9f2b8f",
     "payload/data/.dsh-memory-bodies.json": "dc6020b75bab2ed6109193aea9c3427c22d9d2b6edd223c4c8c6cd87ad0c67dd"
   }
 }
