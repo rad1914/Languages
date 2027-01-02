@@ -1,10 +1,10 @@
 {
   "algorithm": "sha256",
   "files": {
-    "payload/runtime/memories.json": "e736ea9c72848ddd1d8c33e8b0a0802216f5df7f59d94b2e65cc1a90f612e9c5",
+    "payload/runtime/memories.json": "1760c728ab530fc27220b57cc1c01944ed4c6cafff875648b6f792ebf5e8cf5f",
     "payload/runtime/USER.md": "9db6eb1e53645cc4098d66029d1712ad9e11736ec3586f8d4917458fc0d3620d",
-    "payload/runtime/MEMORY.md": "23645ff45b4f8f1c590f475bdb15cd278ace8ef74e7c8c06c921b6bdacac1fe8",
-    "payload/documents/index.json": "646547ce34b2fbe6b25ea53b75970654785f38646abf413bffcdee887414e58c",
+    "payload/runtime/MEMORY.md": "e218067c661ddbb4e0aba078d91ea2632b3ad7dec60f6d9304f4c1d69ac2992f",
+    "payload/documents/index.json": "8f7e0e8d705ea0992fe4a4c82b9b4d896733e8f8a526bb7c7b09d45107ea29aa",
     "payload/documents/active/distrobox-headed-chrome-agent-setup-dsh-chrome-a-ff2a1d6d.md": "9b9af048f427fb7a2f8819d8b3a35cf26518e93bc3c7a757acf1e123b9ba952e",
     "payload/documents/active/dp-review-unattended-login-solution-for-google-c-cf08af9c.md": "3205f7ba683706ddd7be97aaa6b42277b0d1eb5140396f4a215b7c84152e057f",
     "payload/documents/active/anydesk-unattended-access-setup-review-summary-8da22ecc.md": "3ab3f2d01bb6bec1c15d2d49eb0e322844e100d9c051c8819fe65d78b67a3bdf",
@@ -26,6 +26,7 @@
     "payload/documents/active/dsh-black-amoled-theme-plugin-implementation-and-0e329777.md": "f399aa02e1e9ea62ce53ab982c86f2126255064b89f21e6b6ee53167f93459a5",
     "payload/documents/active/dsh-anchored-standard-bundle-fix-invalid-tool-su-a452f427.md": "d90231c96a63b0331de61cb3fd5852c469d62a6ad1dd17e4d9bdbe5425258b9b",
     "payload/documents/active/arch-linux-clean-rebuild-baseline-recovery-plan--ce6ca358.md": "2891652fd0310b5930452f5d4b5256453aec24f4f60fd50a67dcc048a26da476",
+    "payload/documents/active/youtube-studio-upload-scheduling-investigation-k-eb5000fe.md": "c9ff54d1c1fb541f318325f139b98424e66af86fa1224fc44db5b7688914ab76",
     "payload/data/.dsh-memory-bodies.json": "dc6020b75bab2ed6109193aea9c3427c22d9d2b6edd223c4c8c6cd87ad0c67dd"
   }
 }

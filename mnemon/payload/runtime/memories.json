@@ -96,6 +96,18 @@
         "label": "arch",
         "at": "2027-01-02T02:10:21.449Z"
       }
+    },
+    {
+      "content": "Pipeline Gemini → TikTok/YouTube — ESTADO ACTUAL (2027-01-02): VIDEOS GENERADOS (3, en /root/Documents/gemini-video/): 1. fotosintesis_ninos_90s_60fps.mp4 (02:14, 24,970,244 B) — tema: fotosíntesis para niños 2. tardigrados_resistentes_90s_60fps.mp4 (02:22, 25,622,115 B) — tema: tardígrados 3. aurora_boreal_90s_60fps.mp4 (02:30, 19,489,021 B) — tema: aurora boreal TIKTOK: ✅ TODOS SUBIDOS Y PROGRAMADOS - fotosintesis_ninos → 09:30, Friends visibility - tardigrados_resistentes → 15:33, Friends visibility - aurora_boreal → 19:30, Friends visibility - Script: /root/Documents/scripts/tiktok-flow/tiktok-upload-schedule.js (CORREGIDO, funcional) YOUTUBE: ⚠️ PARCIAL - Archivos subidos a YouTube Studio, título/descripción configurados, Guardar clickeado - PERO: No se encontró el selector de Schedule/time en el DOM de YouTube Studio - Visibility \"Public\" se encontró en test anterior pero no en inspección DOM posterior - Script: /root/Documents/scripts/tiktok-flow/youtube-upload-schedule.js (necesita más trabajo para Schedule) - YouTube Studio DOM mapeado: Create→Subir videos→file input→título→descripción→Visibilidad step→Siguiente→Guardar - No se encontraron opciones Public/Schedule en el DOM del paso Visibilidad CHROME KIOSK: Headless Chromium, CDP puerto 9222, perfil /root/.config/chrome-profile-persistent, gemini.google.com abierto TOOLKIT: /root/Documents/scripts/tiktok-flow/ (gemini-capsule.js, tiktok-upload-schedule.js, youtube-upload-schedule.js, tiktok-verify.js, README.md) HORARIOS: 0930, 1533, 1930",
+      "target": "memory",
+      "importance": "normal",
+      "created_at": "2027-01-02T04:12:36.926Z",
+      "updated_at": "2027-01-02T04:12:36.926Z",
+      "origin": {
+        "machine": "5674f3d5-4ec1-458f-9ba0-c5a4eef4ef27",
+        "label": "arch",
+        "at": "2027-01-02T04:12:36.926Z"
+      }
     }
   ]
 }
