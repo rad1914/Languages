@@ -16,7 +16,7 @@
       ],
       "createdAt": "2026-12-29T15:59:34.742Z",
       "updatedAt": "2026-12-29T15:59:34.742Z",
-      "lastAccessedAt": "2027-01-01T19:31:37.705Z",
+      "lastAccessedAt": "2027-01-02T02:10:58.975Z",
       "revision": 1,
       "contentHash": "737214892cf5539bc7b6cbee5b2f338ec9215a3b5983e2c9df6dae857bb0d641",
       "sizeBytes": 2141,
@@ -37,7 +37,7 @@
       ],
       "createdAt": "2026-12-29T21:43:43.073Z",
       "updatedAt": "2026-12-29T21:43:43.073Z",
-      "lastAccessedAt": "2027-01-01T06:18:39.011Z",
+      "lastAccessedAt": "2027-01-02T01:33:31.337Z",
       "revision": 1,
       "contentHash": "751b5e3fa829f5bad9ebcb243e024860cc0e756efff06503362bf4c461b6b53a",
       "sizeBytes": 2569,
@@ -77,7 +77,7 @@
       ],
       "createdAt": "2026-12-30T22:01:46.818Z",
       "updatedAt": "2026-12-30T22:01:46.818Z",
-      "lastAccessedAt": "2027-01-01T07:08:48.411Z",
+      "lastAccessedAt": "2027-01-02T01:25:08.729Z",
       "revision": 1,
       "contentHash": "b056be56e4cf56f4e2cdb9911aea6bccdcb0eb708c1530e829f7a6ad5b89f94a",
       "sizeBytes": 4583,
@@ -98,7 +98,7 @@
       ],
       "createdAt": "2026-12-30T22:07:09.746Z",
       "updatedAt": "2026-12-30T22:07:09.746Z",
-      "lastAccessedAt": "2027-01-01T19:31:37.705Z",
+      "lastAccessedAt": "2027-01-02T02:10:58.975Z",
       "revision": 1,
       "contentHash": "a164231621c4c59feb40a99ceef5b3751141f982d959d5948745236f1ffb9359",
       "sizeBytes": 3210,
@@ -159,7 +159,7 @@
       ],
       "createdAt": "2026-12-31T21:12:54.605Z",
       "updatedAt": "2026-12-31T21:12:54.605Z",
-      "lastAccessedAt": "2027-01-01T19:31:37.705Z",
+      "lastAccessedAt": "2027-01-02T01:24:18.551Z",
       "revision": 1,
       "contentHash": "677e34e52ae4cdb15e79ee44c2cde80372a6296cfc87d3f33dd2eef7e05901ac",
       "sizeBytes": 4710,
@@ -180,7 +180,7 @@
       ],
       "createdAt": "2026-12-31T21:25:44.918Z",
       "updatedAt": "2026-12-31T21:25:44.918Z",
-      "lastAccessedAt": "2027-01-01T17:13:50.711Z",
+      "lastAccessedAt": "2027-01-02T01:25:08.729Z",
       "revision": 1,
       "contentHash": "3040597c6e535184c90e0c3f74ce5a0e7e5fe1da5a6a04c3e2a1c8ee7d0e2e88",
       "sizeBytes": 3852,
@@ -199,7 +199,7 @@
       ],
       "createdAt": "2026-12-31T23:14:12.500Z",
       "updatedAt": "2026-12-31T23:14:12.500Z",
-      "lastAccessedAt": "2027-01-01T17:08:41.251Z",
+      "lastAccessedAt": "2027-01-02T01:24:18.551Z",
       "revision": 1,
       "contentHash": "805c355f3d4d771b689d15ae77f2f6e0930ceaef7cd355411863ccbe2c568fc7",
       "sizeBytes": 3473,
@@ -260,7 +260,7 @@
       ],
       "createdAt": "2027-01-01T17:14:46.225Z",
       "updatedAt": "2027-01-01T17:14:46.225Z",
-      "lastAccessedAt": "2027-01-01T18:14:04.128Z",
+      "lastAccessedAt": "2027-01-02T01:24:18.551Z",
       "revision": 1,
       "contentHash": "25e90fddeb64a1b1fd38132d71ff81b9f4efe518ded49d81102b359428d07d04",
       "sizeBytes": 1962,
@@ -279,7 +279,7 @@
       ],
       "createdAt": "2027-01-01T19:32:02.218Z",
       "updatedAt": "2027-01-01T19:32:02.218Z",
-      "lastAccessedAt": "2027-01-01T20:58:06.285Z",
+      "lastAccessedAt": "2027-01-02T02:10:58.975Z",
       "revision": 1,
       "contentHash": "787354a1ae5b05cd43f79fa71b838fc447dbfa9825e8e3475cf6ad7d242a58c8",
       "sizeBytes": 3493,
@@ -323,10 +323,122 @@
       ],
       "createdAt": "2027-01-01T20:58:47.237Z",
       "updatedAt": "2027-01-01T20:58:47.237Z",
-      "lastAccessedAt": "2027-01-01T20:58:47.237Z",
+      "lastAccessedAt": "2027-01-02T02:10:58.975Z",
       "revision": 1,
       "contentHash": "a5a5ddd6e8fb963dfaedcf46147d8812757777aef25564dec1c1c2bda5506c7f",
       "sizeBytes": 4492,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "b177e4b6-2be0-409a-bc94-38fb898dbc35",
+      "title": "Gemini→TikTok Capsule Pipeline: Schedule Update & Subagent Handoff",
+      "description": "Durable handoff of the Gemini/TikTok capsule pipeline: updated publish times (9:30, 15:33, 19:30), toolkit and kiosk dependencies, two in-flight subagents awaiting results, and committed working-memory entries.",
+      "status": "active",
+      "filename": "gemini-tiktok-capsule-pipeline-schedule-update-s-b177e4b6.md",
+      "relativePath": "documents/active/gemini-tiktok-capsule-pipeline-schedule-update-s-b177e4b6.md",
+      "sourcePaths": [
+        "scripts/tiktok-flow/README.md"
+      ],
+      "sessionIds": [
+        "mnemon-review-v1-3d002e68-9f59-46a9-abcd-ae0254f4baec"
+      ],
+      "createdAt": "2027-01-02T01:24:48.690Z",
+      "updatedAt": "2027-01-02T01:24:48.690Z",
+      "lastAccessedAt": "2027-01-02T01:24:48.690Z",
+      "revision": 1,
+      "contentHash": "4eaf4edeb023ba6e3dd25689b3f2a240beed1c0224bf04625328c455ceb9827f",
+      "sizeBytes": 3509,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "57baa8f9-9667-42c3-b607-b0624034eaf4",
+      "title": "DSH anchored issue — dsh-anchored-standard preset investigation",
+      "description": "Investigation findings for the \"let fix dsh anchored\" request: workspace reference state, memory-log pending item, and what's blocked.",
+      "status": "active",
+      "filename": "dsh-anchored-issue-dsh-anchored-standard-preset--57baa8f9.md",
+      "relativePath": "documents/active/dsh-anchored-issue-dsh-anchored-standard-preset--57baa8f9.md",
+      "sourcePaths": [
+        "~/.dsh/workspace/reference/dsh-anchored-issue.md",
+        "~/.dsh/workspace/memory-log.md"
+      ],
+      "sessionIds": [
+        "mnemon-review-v1-8ddb8c8c-e82e-4cc5-8527-3d40f7305bc1"
+      ],
+      "createdAt": "2027-01-02T01:25:28.124Z",
+      "updatedAt": "2027-01-02T01:25:28.124Z",
+      "lastAccessedAt": "2027-01-02T02:07:52.002Z",
+      "revision": 1,
+      "contentHash": "79c3faa38c5a4ca6d21ae102d3022a1d1a72bbf9065defe973cccd9da6096fde",
+      "sizeBytes": 2221,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "0e329777-5408-4c54-8ffb-f2e681217cc5",
+      "title": "DSH black AMOLED theme plugin — implementation and management",
+      "description": "Durable handoff for the @local/dsh-amoled-black-theme client plugin: identity, overrideTokens mechanism, token table, bundle files, and enable/disable/remove procedure.",
+      "status": "active",
+      "filename": "dsh-black-amoled-theme-plugin-implementation-and-0e329777.md",
+      "relativePath": "documents/active/dsh-black-amoled-theme-plugin-implementation-and-0e329777.md",
+      "sourcePaths": [
+        "dsh-plugin-amoled-black/package.json",
+        "dsh-plugin-amoled-black/cordis.patch.yml",
+        "dsh-plugin-amoled-black/index.js",
+        "dsh-plugin-amoled-black/client.js",
+        "dsh-plugin-amoled-black/locale/en.json",
+        "dsh-plugin-amoled-black/locale/es.json",
+        "dsh-plugin-amoled-black/icon.svg",
+        "dsh-plugin-amoled-black/docs/DETAIL.md",
+        "dsh-plugin-amoled-black/docs/preview.svg"
+      ],
+      "sessionIds": [
+        "mnemon-review-v1-3169d72f-5a6d-44d5-8776-3db49c8034ec"
+      ],
+      "createdAt": "2027-01-02T01:33:33.800Z",
+      "updatedAt": "2027-01-02T01:33:33.800Z",
+      "lastAccessedAt": "2027-01-02T02:07:52.002Z",
+      "revision": 1,
+      "contentHash": "2ab36e68125c7409ce96537e7ba9b83d3214552407cb9071e4de3fc89635e323",
+      "sizeBytes": 3952,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "a452f427-ce93-4f77-b602-b3b6c0aea2b8",
+      "title": "DSH anchored-standard bundle fix — invalid tool-subagent-list-agents entry removed",
+      "description": "Root cause and fix for the anchored-standard preset not loading: cordis.patch.yml referenced a non-existent ./list-agents subpath export of @deepseek-ai/dsh-tool-subagent-control; list_agents is already registered via registerListAgents(ctx) in the plugin apply(). Entry removed and verified.",
+      "status": "active",
+      "filename": "dsh-anchored-standard-bundle-fix-invalid-tool-su-a452f427.md",
+      "relativePath": "documents/active/dsh-anchored-standard-bundle-fix-invalid-tool-su-a452f427.md",
+      "sourcePaths": [
+        "~/.dsh/workspace/reference/dsh-anchored-issue.md"
+      ],
+      "sessionIds": [
+        "mnemon-review-v1-33fcdc31-240d-41b2-95ac-b13f88aec54d"
+      ],
+      "createdAt": "2027-01-02T02:08:17.022Z",
+      "updatedAt": "2027-01-02T02:08:17.022Z",
+      "lastAccessedAt": "2027-01-02T02:08:17.022Z",
+      "revision": 1,
+      "contentHash": "e3e85ad5584221acfe3279da4656af37e72c2bdad25ce97d3c48a44e57414992",
+      "sizeBytes": 3371,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "ce6ca358-2c7a-4db8-b43d-3bd3adb70c16",
+      "title": "Arch Linux Clean Rebuild — Baseline & Recovery Plan (2027-01-02)",
+      "description": "Baseline and recovery plan for the completed 2027-01-02 Arch Linux cleanup: what was removed, what was preserved, verification results, backup paths, and outstanding issues.",
+      "status": "active",
+      "filename": "arch-linux-clean-rebuild-baseline-recovery-plan--ce6ca358.md",
+      "relativePath": "documents/active/arch-linux-clean-rebuild-baseline-recovery-plan--ce6ca358.md",
+      "sourcePaths": [],
+      "sessionIds": [
+        "mnemon-review-v1-7fae9e52-0d44-442d-ab5f-bae93f8e93b1"
+      ],
+      "createdAt": "2027-01-02T02:11:09.639Z",
+      "updatedAt": "2027-01-02T02:11:09.639Z",
+      "lastAccessedAt": "2027-01-02T02:11:09.639Z",
+      "revision": 1,
+      "contentHash": "e9413230a90c3b42a3b8a89fdaae134ad75035c8ae34ac5044f8c71580400b85",
+      "sizeBytes": 3340,
       "memoryBodyIds": []
     }
   ]

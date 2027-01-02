@@ -24,6 +24,78 @@
         "label": "arch",
         "at": "2027-01-01T17:08:46.534Z"
       }
+    },
+    {
+      "content": "Gemini/TikTok capsule pipeline: toolkit at /root/Documents/scripts/tiktok-flow/ — gemini-capsule.js (generate + download capsule), tiktok-upload-schedule.js (upload & schedule; Friends visibility only, private videos can't be scheduled), tiktok-verify.js (review Posts); README.md has details. Copy finished videos to /root/Documents/gemini-video/. gofile upload: curl -F \"file=@<path>\" https://upload.gofile.io/uploadFile. Kiosk Chrome on :0 logged in, profile /tmp/chrome-profile-persistent, CDP port 9222. Desired schedule: videos at 9:00, 15:30, 19:30, no repeated ideas, fill gaps with new generation.",
+      "target": "memory",
+      "importance": "normal",
+      "created_at": "2027-01-02T01:17:28.752Z",
+      "updated_at": "2027-01-02T01:17:28.752Z",
+      "origin": {
+        "machine": "5674f3d5-4ec1-458f-9ba0-c5a4eef4ef27",
+        "label": "arch",
+        "at": "2027-01-02T01:17:28.752Z"
+      }
+    },
+    {
+      "content": "Updated schedule times for Gemini/TikTok capsule pipeline: videos to post at 9:30, 15:33, 19:30 (replaces earlier 9:00, 15:30, 19:30). No repeated ideas; fill gaps with new generation. Toolkit unchanged: /root/Documents/scripts/tiktok-flow/ (gemini-capsule.js, tiktok-upload-schedule.js, tiktok-verify.js, README.md). Videos copied to /root/Documents/gemini-video/. Kiosk Chrome CDP 127.0.0.1:9222, DISPLAY=:0, profile /tmp/chrome-profile-persistent. TikTok visibility Friends only (private can't be scheduled). gofile upload available as fallback.",
+      "target": "memory",
+      "importance": "normal",
+      "created_at": "2027-01-02T01:20:01.606Z",
+      "updated_at": "2027-01-02T01:20:01.606Z",
+      "origin": {
+        "machine": "5674f3d5-4ec1-458f-9ba0-c5a4eef4ef27",
+        "label": "arch",
+        "at": "2027-01-02T01:20:01.606Z"
+      }
+    },
+    {
+      "content": "Arch congelado como baseline: no más limpieza agresiva; no tocar Mesa/Vulkan/LLVM/Node.js/PM2/AMD ni drivers.",
+      "target": "memory",
+      "importance": "normal",
+      "created_at": "2027-01-02T01:32:40.979Z",
+      "updated_at": "2027-01-02T01:32:40.979Z",
+      "origin": {
+        "machine": "5674f3d5-4ec1-458f-9ba0-c5a4eef4ef27",
+        "label": "arch",
+        "at": "2027-01-02T01:32:40.979Z"
+      }
+    },
+    {
+      "content": "Regla: nunca instalar paquetes en la máquina host; usar siempre distrobox y apagarlo (turn off) al terminar.",
+      "target": "memory",
+      "importance": "critical",
+      "created_at": "2027-01-02T01:34:56.715Z",
+      "updated_at": "2027-01-02T01:34:56.715Z",
+      "origin": {
+        "machine": "5674f3d5-4ec1-458f-9ba0-c5a4eef4ef27",
+        "label": "arch",
+        "at": "2027-01-02T01:34:56.715Z"
+      }
+    },
+    {
+      "content": "Regla: delegar todo el trabajo a subagente dedicado; nunca trabajar manualmente en la sesión principal.",
+      "target": "memory",
+      "importance": "critical",
+      "created_at": "2027-01-02T02:10:01.136Z",
+      "updated_at": "2027-01-02T02:10:01.136Z",
+      "origin": {
+        "machine": "5674f3d5-4ec1-458f-9ba0-c5a4eef4ef27",
+        "label": "arch",
+        "at": "2027-01-02T02:10:01.136Z"
+      }
+    },
+    {
+      "content": "Nombre preferido: Sr. Rad; ubicación estimada: Ciudad Guzmán, Jalisco, México (no confirmada).",
+      "target": "user",
+      "importance": "normal",
+      "created_at": "2027-01-02T02:10:21.449Z",
+      "updated_at": "2027-01-02T02:10:21.449Z",
+      "origin": {
+        "machine": "5674f3d5-4ec1-458f-9ba0-c5a4eef4ef27",
+        "label": "arch",
+        "at": "2027-01-02T02:10:21.449Z"
+      }
     }
   ]
 }
