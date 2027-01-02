@@ -4,7 +4,7 @@
     "payload/runtime/memories.json": "a26eb8278c66b28591efae43703b5ae7818fa732f91edb3c1a218b4b488a2945",
     "payload/runtime/USER.md": "9db6eb1e53645cc4098d66029d1712ad9e11736ec3586f8d4917458fc0d3620d",
     "payload/runtime/MEMORY.md": "15dfe7996d49cf67cadd968f2eff1f3ad46879c6ef8bef8442da0cb92acf4124",
-    "payload/documents/index.json": "49b6d3b488f291901cfd301db92410678d481f2c4190079e940df0ddca43524d",
+    "payload/documents/index.json": "21207fb4a7526643139ffc9ab1150ca33b1a7a8dd51b8aa518e147cc46aec5ef",
     "payload/documents/active/distrobox-headed-chrome-agent-setup-dsh-chrome-a-ff2a1d6d.md": "9b9af048f427fb7a2f8819d8b3a35cf26518e93bc3c7a757acf1e123b9ba952e",
     "payload/documents/active/dp-review-unattended-login-solution-for-google-c-cf08af9c.md": "3205f7ba683706ddd7be97aaa6b42277b0d1eb5140396f4a215b7c84152e057f",
     "payload/documents/active/anydesk-unattended-access-setup-review-summary-8da22ecc.md": "3ab3f2d01bb6bec1c15d2d49eb0e322844e100d9c051c8819fe65d78b67a3bdf",
@@ -27,6 +27,8 @@
     "payload/documents/active/dsh-anchored-standard-bundle-fix-invalid-tool-su-a452f427.md": "d90231c96a63b0331de61cb3fd5852c469d62a6ad1dd17e4d9bdbe5425258b9b",
     "payload/documents/active/arch-linux-clean-rebuild-baseline-recovery-plan--ce6ca358.md": "2891652fd0310b5930452f5d4b5256453aec24f4f60fd50a67dcc048a26da476",
     "payload/documents/active/youtube-studio-upload-scheduling-investigation-k-eb5000fe.md": "c9ff54d1c1fb541f318325f139b98424e66af86fa1224fc44db5b7688914ab76",
+    "payload/documents/active/gemini-tiktok-youtube-pipeline-completion-full-v-bcafd8ba.md": "ad6f99388ff4e563023774cdfca406c91aee8b355f747000e60e2b1e160d504a",
+    "payload/documents/active/tiktok-schedule-discrepancy-rate-limit-blocker-p-2cf40a4b.md": "10114e30337de3488fe94daede1052b840e9b6b511120450b7f17e317714dfa9",
     "payload/data/.dsh-memory-bodies.json": "dc6020b75bab2ed6109193aea9c3427c22d9d2b6edd223c4c8c6cd87ad0c67dd"
   }
 }

@@ -138,7 +138,7 @@
       ],
       "createdAt": "2026-12-31T04:05:49.262Z",
       "updatedAt": "2026-12-31T04:05:49.262Z",
-      "lastAccessedAt": "2027-01-02T15:56:49.325Z",
+      "lastAccessedAt": "2027-01-02T18:51:15.318Z",
       "revision": 1,
       "contentHash": "42a43d1a31e60ba530b4fbba0657f042f3bcae735da333d9b1970b4ae955f7c1",
       "sizeBytes": 4681,
@@ -180,7 +180,7 @@
       ],
       "createdAt": "2026-12-31T21:25:44.918Z",
       "updatedAt": "2026-12-31T21:25:44.918Z",
-      "lastAccessedAt": "2027-01-02T01:25:08.729Z",
+      "lastAccessedAt": "2027-01-02T16:12:37.224Z",
       "revision": 1,
       "contentHash": "3040597c6e535184c90e0c3f74ce5a0e7e5fe1da5a6a04c3e2a1c8ee7d0e2e88",
       "sizeBytes": 3852,
@@ -260,7 +260,7 @@
       ],
       "createdAt": "2027-01-01T17:14:46.225Z",
       "updatedAt": "2027-01-01T17:14:46.225Z",
-      "lastAccessedAt": "2027-01-02T15:56:49.325Z",
+      "lastAccessedAt": "2027-01-02T18:51:15.318Z",
       "revision": 1,
       "contentHash": "25e90fddeb64a1b1fd38132d71ff81b9f4efe518ded49d81102b359428d07d04",
       "sizeBytes": 1962,
@@ -344,7 +344,7 @@
       ],
       "createdAt": "2027-01-02T01:24:48.690Z",
       "updatedAt": "2027-01-02T01:24:48.690Z",
-      "lastAccessedAt": "2027-01-02T15:56:49.325Z",
+      "lastAccessedAt": "2027-01-02T18:51:15.318Z",
       "revision": 1,
       "contentHash": "4eaf4edeb023ba6e3dd25689b3f2a240beed1c0224bf04625328c455ceb9827f",
       "sizeBytes": 3509,
@@ -457,10 +457,54 @@
       ],
       "createdAt": "2027-01-02T04:13:57.190Z",
       "updatedAt": "2027-01-02T04:13:57.190Z",
-      "lastAccessedAt": "2027-01-02T15:56:49.325Z",
+      "lastAccessedAt": "2027-01-02T16:12:37.224Z",
       "revision": 1,
       "contentHash": "4be9e53aee64be5beb1c3c600962a5d1371ca6cc4dec45939e6b5598b2401e37",
       "sizeBytes": 5200,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "bcafd8ba-a8bd-44f6-91c1-5ce11e807f82",
+      "title": "Gemini→TikTok/YouTube Pipeline Completion & Full Video Inventory",
+      "description": "Final state of the educational science video pipeline: all 12 videos inventoried, 3 new videos scheduled on TikTok (Friends) and YouTube (Público) at 09:30/15:33/19:30, TikTok upload verification (9/12 confirmed by filename), VIDEO_IDEAS_LOG.md created.",
+      "status": "active",
+      "filename": "gemini-tiktok-youtube-pipeline-completion-full-v-bcafd8ba.md",
+      "relativePath": "documents/active/gemini-tiktok-youtube-pipeline-completion-full-v-bcafd8ba.md",
+      "sourcePaths": [
+        "scripts/tiktok-flow/README.md",
+        "gemini-video/VIDEO_IDEAS_LOG.md"
+      ],
+      "sessionIds": [
+        "mnemon-review-v1-de33757e-9587-4c6a-b19b-3f56e46af014"
+      ],
+      "createdAt": "2027-01-02T16:13:13.030Z",
+      "updatedAt": "2027-01-02T16:13:13.030Z",
+      "lastAccessedAt": "2027-01-02T18:51:15.318Z",
+      "revision": 1,
+      "contentHash": "74cfdd5eb3f91b981f92d7a0c7dad07f2b9ee2c24bfbf269187cc48961dce379",
+      "sizeBytes": 5633,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "2cf40a4b-97f2-4d8a-811d-c8d2dd792edc",
+      "title": "TikTok Schedule Discrepancy & Rate-Limit Blocker — Pending Correction",
+      "description": "Handoff of TikTok audit findings: 3 new videos published immediately instead of scheduled for 09:30/15:33/19:30, HTTP 429 rate limit blocking correction, 3 filenames unmatched; remediation steps after rate limit lifts.",
+      "status": "active",
+      "filename": "tiktok-schedule-discrepancy-rate-limit-blocker-p-2cf40a4b.md",
+      "relativePath": "documents/active/tiktok-schedule-discrepancy-rate-limit-blocker-p-2cf40a4b.md",
+      "sourcePaths": [
+        "gemini-video/VIDEO_IDEAS_LOG.md",
+        "scripts/tiktok-flow/README.md"
+      ],
+      "sessionIds": [
+        "mnemon-review-v1-74b83547-ea2c-43a7-b4a5-a21402db78ff"
+      ],
+      "createdAt": "2027-01-02T18:51:53.652Z",
+      "updatedAt": "2027-01-02T18:51:53.652Z",
+      "lastAccessedAt": "2027-01-02T18:51:53.652Z",
+      "revision": 1,
+      "contentHash": "6adb2b165b70b0e777bb7f9805b417f3c1b730c5931895a801ee1d7f2dde843e",
+      "sizeBytes": 3189,
       "memoryBodyIds": []
     }
   ]
